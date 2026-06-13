@@ -1,2 +1,2 @@
-// Initialize AOS
-AOS.init();
+// Initialize AOS (Animate On Scroll) library
+AOS.init(); 
